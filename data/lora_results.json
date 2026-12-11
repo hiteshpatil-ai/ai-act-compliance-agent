@@ -1,0 +1,34 @@
+{
+ "Qwen2.5-1.5B base, zero-shot": {
+  "n": 60,
+  "json_valid": 1.0,
+  "tier_accuracy": 0.4,
+  "reference_accuracy": 0.183,
+  "macro_f1": 0.278,
+  "under_classified": 17
+ },
+ "Qwen2.5-1.5B base, few-shot": {
+  "n": 60,
+  "json_valid": 1.0,
+  "tier_accuracy": 0.45,
+  "reference_accuracy": 0.283,
+  "macro_f1": 0.347,
+  "under_classified": 27
+ },
+ "Qwen2.5-1.5B + LoRA, zero-shot": {
+  "n": 60,
+  "json_valid": 0.983,
+  "tier_accuracy": 0.733,
+  "reference_accuracy": 0.317,
+  "macro_f1": 0.703,
+  "under_classified": 8
+ },
+ "Qwen2.5-1.5B + LoRA + provision lookup": {
+  "n": 60,
+  "json_valid": 0.983,
+  "tier_accuracy": 0.75,
+  "reference_accuracy": 0.683,
+  "macro_f1": 0.734,
+  "under_classified": 7
+ }
+}
